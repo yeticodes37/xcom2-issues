@@ -1,2 +1,2 @@
 # xcom2-issues
-Issues for xcom2 facilities project
+Issues repository for xcom2 facilities project
